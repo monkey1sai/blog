@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'V6_ljPF3Bxo', title: '再揮一棒 One More Swing', date: '2026-12-01', length: '2:38',
+    intro: '九局下半、兩出局滿壘，一個總被說「個子太小」的少棒打者站上打擊區；看台最後一排，是剛下工、工作服還沾著泥漿的阿爸，他不會喊，只會鼓掌。A♭ 大調、131 BPM 的熱血英雄繁中原創歌曲（導唱旋律版）：Solar Brass 銅管代替男聲 0 秒唱出副歌鉤子，法國號在長音處對位，間奏全場拍手，橋段收薄，終段最響。故事為虛構。',
+    tags: ['熱血英雄', '原創歌曲', '導唱', '銅管', 'AURORA MCP'] },
   { id: '0xsTYuLVMFQ', title: '千里一諾 A Promise Across a Thousand Li', date: '2026-11-30', length: '2:58',
     intro: '戰亂年代，信使答應臨死的戰友把家書送回村口等他的娘；春過黃河、夏穿峽谷、秋翻山嶺，冬至望見那戶人家，母親沒哭，只把信捧在手，留他喝碗熱湯再走。C♯ 小調、61 BPM 的古風史詩繁中原創歌曲（導唱旋律版）：Autumn Moon Erhu 代替男聲 0 秒唱出副歌鉤子，大提琴在長音窗裡反向對位，主歌二太鼓打出馬蹄、銅鈴像驛馬鈴，橋段收薄，終段最響。故事為虛構。',
     tags: ['古風史詩', '原創歌曲', '導唱', '二胡', 'AURORA MCP'] },
