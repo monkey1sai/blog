@@ -1,15 +1,23 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SPONSORSHIP_URL } from '../consts';
+import { SPONSORSHIP_URL, PORTALY_URL } from '../consts';
 ---
 
-<BaseLayout title="贊助支持" description="自願贊助 Jacks 的遊戲、音樂與 AI 實作。透過既有商店選擇 OKX、派網鏈上收款或派網 UUID 站內轉幣；閱讀與已開放的下載維持免費。">
+<BaseLayout title="贊助支持" description="自願贊助 Jacks 的遊戲、音樂與 AI 實作。可到 Portaly 自願贊助或查看商品，也可透過既有商店選擇 OKX、派網鏈上收款或派網 UUID 站內轉幣；閱讀與已開放的下載維持免費。">
   <div class="container support-page">
     <header class="page-header">
       <p class="eyebrow">Support the next idea</p>
       <h1>讓下一個想法，<br />也有機會做出來。</h1>
       <p>我持續把遊戲、音樂與 AI 工具做成作品，也把實作的選擇與過程留在這裡。如果其中一件作品幫上了忙，歡迎用你方便的方式支持後續創作與維護。</p>
     </header>
+
+    <section class="card support-entry" aria-labelledby="support-portaly-title">
+      <p class="eyebrow">Portaly</p>
+      <h2 id="support-portaly-title">自願贊助，或看看我的商品</h2>
+      <p>喜歡的話，歡迎到 Portaly 自願贊助或看看我的商品。閱讀本站與已開放的技能下載維持免費，不需要購買或贊助。</p>
+      <a class="btn btn-primary" href={PORTALY_URL} rel="noopener" target="_blank">前往 Portaly →</a>
+      <p class="muted support-note">開啟 portaly.cc/monkey1sai，查看商品與自願贊助方式。</p>
+    </section>
 
     <section class="card support-entry" aria-labelledby="support-methods-title">
       <p class="eyebrow">Voluntary support</p>

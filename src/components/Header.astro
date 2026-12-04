@@ -1,5 +1,5 @@
 ---
-import { NAV, SITE } from '../consts';
+import { NAV, SITE, PORTALY_URL } from '../consts';
 import ThemeToggle from './ThemeToggle.astro';
 import { getPosts } from '../lib/content';
 const hasPosts = (await getPosts()).length > 0;
@@ -31,6 +31,7 @@ const isCurrent = (href: string) => {
       {navigation.map((item) => (
         <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
       ))}
+      <a href={PORTALY_URL} rel="noopener" target="_blank">Portaly</a>
     </nav>
     <ThemeToggle />
   </div>

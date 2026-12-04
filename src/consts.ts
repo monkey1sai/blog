@@ -8,6 +8,7 @@ export const SITE = {
     'Jacks（monkey1sai）的作品集與開發筆記：瀏覽器遊戲、AI 遊戲代理、即時音訊合成、MCP 工具與 Agent 技能商店。',
   locale: 'zh-TW',
   ogImage: '/og-default.png',
+  portaly: 'https://portaly.cc/monkey1sai',
 } as const;
 
 export const NAV = [
@@ -22,8 +23,10 @@ export const NAV = [
 ] as const;
 
 export const SPONSORSHIP_URL = 'https://shop.jackshappybot.com/#sponsorship';
+export const PORTALY_URL = SITE.portaly;
 
 export const SOCIALS = [
+  { name: 'Portaly', handle: 'monkey1sai', url: PORTALY_URL },
   { name: 'X', handle: '@monkey1sai', url: 'https://x.com/monkey1sai' },
   { name: 'Threads', handle: '@monkey1sai', url: 'https://www.threads.com/@monkey1sai' },
   { name: 'GitHub', handle: 'monkey1sai', url: 'https://github.com/monkey1sai' },
