@@ -1,6 +1,12 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'YRpqWRULWmY', title: '城磚上的名字 The Name in the Wall Brick', date: '2026-12-04', length: '2:46',
+    intro: '秦漢之際被徵去築長城的民夫，秋收沒收完就被點名上山，妻子把冬衣縫了三遍等他春天回來；他在一塊青磚內側刻下她的名字、砌進城牆，磚面朝南對著故鄉。F♯ 小調、63 BPM 的古風史詩繁中原創歌曲（導唱旋律版）：第一次用 Bamboo Dizi 竹笛當導唱，二胡在長音處對位，太鼓打出夯土節奏，橋段收薄，終段最響。故事為虛構。',
+    tags: ['古風史詩', '原創歌曲', '導唱', '竹笛', 'AURORA MCP'] },
+  { id: 'a3BhjrGQkmk', title: '修不好的錶 The Unmended Watch', date: '2026-12-03', length: '2:33',
+    intro: '騎樓下的老修錶師傅修得好所有人的錶，唯獨妻子倒下那天停在三點半的那支錶一直不肯修；最後他上緊發條，讓它再走。B♭ 小調、100 BPM 的滄桑情歌繁中原創歌曲（導唱旋律版）：Zephyr 第一次當導唱，Clockwork Music Box 做間奏鉤子，沙鈴像秒針滴答，橋段前停掉、「滴答一聲」時重新走。故事為虛構。',
+    tags: ['滄桑情歌', '原創歌曲', '導唱', '音樂盒', 'AURORA MCP'] },
   { id: 'V6_ljPF3Bxo', title: '再揮一棒 One More Swing', date: '2026-12-01', length: '2:38',
     intro: '九局下半、兩出局滿壘，一個總被說「個子太小」的少棒打者站上打擊區；看台最後一排，是剛下工、工作服還沾著泥漿的阿爸，他不會喊，只會鼓掌。A♭ 大調、131 BPM 的熱血英雄繁中原創歌曲（導唱旋律版）：Solar Brass 銅管代替男聲 0 秒唱出副歌鉤子，法國號在長音處對位，間奏全場拍手，橋段收薄，終段最響。故事為虛構。',
     tags: ['熱血英雄', '原創歌曲', '導唱', '銅管', 'AURORA MCP'] },
