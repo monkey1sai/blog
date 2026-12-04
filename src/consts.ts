@@ -27,7 +27,7 @@ export const SOCIALS = [
   { name: 'X', handle: '@monkey1sai', url: 'https://x.com/monkey1sai' },
   { name: 'Threads', handle: '@monkey1sai', url: 'https://www.threads.com/@monkey1sai' },
   { name: 'GitHub', handle: 'monkey1sai', url: 'https://github.com/monkey1sai' },
-  { name: 'YouTube', handle: '竣傑的AiCraftLabTW', url: 'https://www.youtube.com/@Aicraftlab-f3s' },
+  { name: 'YouTube', handle: 'Jacks的AiCraftLabTW', url: 'https://www.youtube.com/@Aicraftlab-f3s' },
   { name: 'itch.io', handle: 'monkey1sai', url: 'https://monkey1sai.itch.io' },
 ] as const;
 
