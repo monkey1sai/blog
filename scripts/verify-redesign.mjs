@@ -7,6 +7,7 @@ assert.deepEqual(cardIds, ['changshan-longdan', 'codex-jev-integration', 'ai-fli
 assert(!home.includes('id="posts-title"'), 'No published posts: hide homepage article area');
 assert(!home.includes('href="/blog/"'), 'No published posts: hide article navigation');
 assert(!home.includes('待竣傑確認'));
+assert(!home.includes('待 Jacks 確認'));
 let pages = 0;
 function visit(dir) {
   for (const item of readdirSync(dir, { withFileTypes: true })) {
@@ -17,6 +18,7 @@ function visit(dir) {
       for (const match of html.matchAll(/<img[^>]+src="(\/[^"?#]+)"/g)) assert(existsSync(join('dist', match[1])), `Missing image ${match[1]} in ${path}`);
       assert(!/<(?:video|iframe)\b/.test(html), `Unexpected embedded video: ${path}`);
       assert(!html.includes('待竣傑確認'), `Placeholder in ${path}`);
+      assert(!html.includes('待 Jacks 確認'), `Placeholder in ${path}`);
     }
   }
 }

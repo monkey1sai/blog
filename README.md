@@ -1,8 +1,8 @@
-# 許竣傑 · AI Craft Lab
+# Jacks · AI Craft Lab
 
 > 把想法做出來，把過程留下來。
 
-許竣傑（monkey1sai）的個人作品集與開發筆記。使用 [Astro](https://astro.build) 產生純靜態網站，部署到 Cloudflare Pages。
+Jacks（monkey1sai）的個人作品集與開發筆記。使用 [Astro](https://astro.build) 產生純靜態網站，部署到 Cloudflare Pages。
 
 ## 本機開發
 

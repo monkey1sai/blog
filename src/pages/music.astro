@@ -7,7 +7,7 @@ const f = songs[0];
 const tags = [...new Set(songs.flatMap((s) => s.tags))];
 const PAGE = MUSIC_PAGE_SIZE;
 ---
-<BaseLayout title="音樂" description="許竣傑用 AURORA MCP 與 AI 協作創作的歌曲與配樂。">
+<BaseLayout title="音樂" description="Jacks 用 AURORA MCP 與 AI 協作創作的歌曲與配樂。">
   <div class="container" style="padding-bottom:var(--space-section)">
     <header class="page-header"><p class="eyebrow">Music / Original works · 共 {songs.length} 首</p><h1>我的創作音樂</h1><p>用 AURORA MCP 讓 AI agent 操作合成器與編曲，我負責題目、方向和最後的耳朵。點下方任一首即可在上方播放。</p></header>
     {f && <section class="card featured music-interactive" id="featured" tabindex="-1" aria-labelledby="f-title">

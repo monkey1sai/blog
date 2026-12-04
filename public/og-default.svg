@@ -22,7 +22,7 @@
     <circle cx="47" cy="42" r="5" fill="url(#accent)"/>
     <text x="88" y="44" font-family="JetBrains Mono, Noto Sans Mono CJK TC, monospace" font-size="26" fill="#22D3EE">$ monkey1sai --build --ship</text>
   </g>
-  <text x="96" y="300" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-weight="700" font-size="76" fill="#F8FAFC">許竣傑 · AI Craft Lab</text>
+  <text x="96" y="300" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-weight="700" font-size="76" fill="#F8FAFC">Jacks · AI Craft Lab</text>
   <text x="96" y="390" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-weight="500" font-size="40" fill="url(#accent)">讓 AI 不只會回答，還能創作、執行與交付。</text>
   <text x="96" y="510" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif" font-size="28" fill="#94A3B8">遊戲 · AI Agent · 音訊合成 · MCP 工具 · 作品集與開發筆記</text>
 </svg>

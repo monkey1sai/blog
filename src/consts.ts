@@ -1,11 +1,11 @@
 export const SITE = {
-  name: '許竣傑 · AI Craft Lab',
+  name: 'Jacks · AI Craft Lab',
   shortName: 'AI Craft Lab',
-  author: '許竣傑',
+  author: 'Jacks',
   handle: 'monkey1sai',
   tagline: '把想法做出來，把過程留下來。',
   description:
-    '許竣傑（monkey1sai）的作品集與開發筆記：瀏覽器遊戲、AI 遊戲代理、即時音訊合成、MCP 工具與 Agent 技能商店。',
+    'Jacks（monkey1sai）的作品集與開發筆記：瀏覽器遊戲、AI 遊戲代理、即時音訊合成、MCP 工具與 Agent 技能商店。',
   locale: 'zh-TW',
   ogImage: '/og-default.png',
 } as const;

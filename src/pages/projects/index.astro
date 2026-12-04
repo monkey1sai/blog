@@ -7,7 +7,7 @@ const projects = await getProjects();
 const categories = Object.entries(PROJECT_CATEGORIES).filter(([key]) => projects.some((p) => p.data.category === key));
 const statuses = Object.entries(PROJECT_STATUS).filter(([key]) => projects.some((p) => p.data.status === key));
 ---
-<BaseLayout title="作品集" description="許竣傑的遊戲、AI 工具與工程實驗。依題目和階段探索作品，閱讀選擇、協作與驗證過程。">
+<BaseLayout title="作品集" description="Jacks 的遊戲、AI 工具與工程實驗。依題目和階段探索作品，閱讀選擇、協作與驗證過程。">
   <div class="container" style="padding-bottom:var(--space-section)">
     <header class="page-header"><p class="eyebrow">Projects / Work in context</p><h1>作品與實作</h1><p>能玩的作品、能用的工具，以及還在探索的問題。點進案例，看每一次選擇與目前的證據。</p></header>
     <div data-filters hidden>
