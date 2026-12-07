@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'FWHucorCB7c', title: '踩下去 Keep Pedaling', date: '2026-12-07', length: '2:24',
+    intro: '單車環島第九天，東海岸台 11 線逆風、膝蓋抗議；山腰阿伯遞來一瓶水說「風再硬也硬不過腿」，天亮時換我跟風賽跑、回到出發的地方。D♭ 大調、125 BPM 的熱血英雄繁中原創歌曲（導唱旋律版）：Monolith Solo 第一次當導唱，多數句子弱起進拍，Gilded Fanfare 銅管在長音處對位，Storm Ostinato 在上方轉出「車輪」頑固音型，終段升半音到 D 大調最響。故事為虛構。',
+    tags: ['熱血英雄', '原創歌曲', '導唱', '單車', 'AURORA MCP'] },
   { id: 'YRpqWRULWmY', title: '城磚上的名字 The Name in the Wall Brick', date: '2026-12-04', length: '2:46',
     intro: '秦漢之際被徵去築長城的民夫，秋收沒收完就被點名上山，妻子把冬衣縫了三遍等他春天回來；他在一塊青磚內側刻下她的名字、砌進城牆，磚面朝南對著故鄉。F♯ 小調、63 BPM 的古風史詩繁中原創歌曲（導唱旋律版）：第一次用 Bamboo Dizi 竹笛當導唱，二胡在長音處對位，太鼓打出夯土節奏，橋段收薄，終段最響。故事為虛構。',
     tags: ['古風史詩', '原創歌曲', '導唱', '竹笛', 'AURORA MCP'] },
