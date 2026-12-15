@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: '37jvKxlzuxk', title: '十二秒 Twelve Seconds', date: '2026-12-15', length: '2:50',
+    intro: '爸走了以後，手機一直跳出「儲存空間不足」；照片和歌一張張刪掉，只留下他最後一則 12 秒的語音：「記得吃飯，別太晚睡。」F 小調、100 BPM 的滄桑情歌繁中原創歌曲（導唱旋律版）：Andes Pan Flute 排笛當導唱，拇指琴在 0 秒奏出像語音提示的鉤子，十二弦吉他分解和弦，橋段最後一小節 stop-time，終段最響。故事為虛構。',
+    tags: ['滄桑情歌', '原創歌曲', '導唱', '排笛', 'AURORA MCP'] },
   { id: 'FWHucorCB7c', title: '踩下去 Keep Pedaling', date: '2026-12-07', length: '2:24',
     intro: '單車環島第九天，東海岸台 11 線逆風、膝蓋抗議；山腰阿伯遞來一瓶水說「風再硬也硬不過腿」，天亮時換我跟風賽跑、回到出發的地方。D♭ 大調、125 BPM 的熱血英雄繁中原創歌曲（導唱旋律版）：Monolith Solo 第一次當導唱，多數句子弱起進拍，Gilded Fanfare 銅管在長音處對位，Storm Ostinato 在上方轉出「車輪」頑固音型，終段升半音到 D 大調最響。故事為虛構。',
     tags: ['熱血英雄', '原創歌曲', '導唱', '單車', 'AURORA MCP'] },
