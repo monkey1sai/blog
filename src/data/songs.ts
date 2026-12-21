@@ -1,6 +1,15 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'MMGKupdnds8', title: '門後那把鑰匙 The Key Behind the Door', date: '2026-12-21', length: '1:40',
+    intro: '她搬走前把一把備用鑰匙掛在門後，說忘了帶就自己開門；多年後巷口路燈換過好幾趟、信箱空了，鑰匙還掛在老地方，紅繩沒有解下。B 小調五聲音階、85 BPM 的古箏滄桑情歌繁中原創歌曲（人聲版，Runway 女聲演唱）：原曲以 21 弦古箏 MCP 製作，旋律幾乎全用空弦音，副歌長音用搖指，前奏泛音、間奏刮奏。',
+    tags: ['滄桑情歌', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
+  { id: 'Xa9iRFqD8yM', title: '隔岸有聲', date: '2026-12-21', length: '3:40',
+    intro: '古箏與洞簫隔著河，像隔岸的兩個人：一個才起了頭，另一個就知道下一句怎麼接；3:20 開頭那段箏聲又回來，第一次聽像在等船，這一次像是已經認出船頭站著誰。古箏原曲（動態歌詞），沒有人聲，以合成樂器演奏；用 Aurora MCP 21 弦古箏搭配洞簫製作。',
+    tags: ['古箏', '洞簫', '器樂', '古箏原曲', '21 弦古箏'] },
+  { id: 'HLtU8u3DvJI', title: '等一陣東風 Waiting for the East Wind', date: '2026-12-16', length: '2:55',
+    intro: '大戰前夜，江面結霜、萬船無聲；山頭有人點著一盞燈，等一陣東風，他知道風一來，這條江就要燒紅。對岸也有倚門的娘、夢裡回村的少年；他多想風別來得那麼準，可是，旗動了。E♭ 小調（尾句轉 E♭ 大調）、58 BPM 的古風史詩繁中原創歌曲（人聲版，Runway 男聲演唱）：原曲以 AURORA MCP 製作，竹笛、古箏、戰鼓與風聲。故事為虛構。',
+    tags: ['古風史詩', '原創歌曲', '人聲版', '東風', 'AURORA MCP'] },
   { id: '37jvKxlzuxk', title: '十二秒 Twelve Seconds', date: '2026-12-15', length: '2:50',
     intro: '爸走了以後，手機一直跳出「儲存空間不足」；照片和歌一張張刪掉，只留下他最後一則 12 秒的語音：「記得吃飯，別太晚睡。」F 小調、100 BPM 的滄桑情歌繁中原創歌曲（導唱旋律版）：Andes Pan Flute 排笛當導唱，拇指琴在 0 秒奏出像語音提示的鉤子，十二弦吉他分解和弦，橋段最後一小節 stop-time，終段最響。故事為虛構。',
     tags: ['滄桑情歌', '原創歌曲', '導唱', '排笛', 'AURORA MCP'] },
