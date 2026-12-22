@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: '2w8oC-bl5Ws', title: '不做背景 Not a Background Name', date: '2026-12-22', length: '3:43',
+    intro: '有些人總是默默把事情做好，名字卻只被寫在頁邊；被提醒「安靜站好別張揚」，就把不甘心折起來收進口袋。寫給每一個曾在人群裡當那個不起眼的背景、心裡那團火一直沒熄的人。D 大調五聲音階、120 BPM 的 21 弦古箏都市熱血流行繁中原創歌曲（人聲版，Runway 華語女聲演唱）：原曲以 21 弦古箏 MCP 製作，前奏泛音留白蓄勢，副歌與終段用八分音符分解和弦、搖指與刮奏一路推向爆發。',
+    tags: ['熱血英雄', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
   { id: 'MMGKupdnds8', title: '門後那把鑰匙 The Key Behind the Door', date: '2026-12-21', length: '1:40',
     intro: '她搬走前把一把備用鑰匙掛在門後，說忘了帶就自己開門；多年後巷口路燈換過好幾趟、信箱空了，鑰匙還掛在老地方，紅繩沒有解下。B 小調五聲音階、85 BPM 的古箏滄桑情歌繁中原創歌曲（人聲版，Runway 女聲演唱）：原曲以 21 弦古箏 MCP 製作，旋律幾乎全用空弦音，副歌長音用搖指，前奏泛音、間奏刮奏。',
     tags: ['滄桑情歌', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
