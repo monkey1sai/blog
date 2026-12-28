@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: '_1Ef57Ui8iI', title: '並肩破風 Side by Side Through the Wind', date: '2026-12-28', length: '3:44',
+    intro: '年少在風雨操場許下並肩看世界的約定，走過分岔與深夜低潮後，仍記得彼此掌心的餘溫。寫給每一個曾被夢想與現實拉扯、卻還有人並肩的你。D 大調、116 BPM 的 21 弦古箏熱血青春繁中原創歌曲（人聲版，Runway 華語女聲演唱）：原曲以 21 弦古箏 MCP 製作，開場低音八度與上行刮奏預告副歌鉤子，副歌與終段疊入搖指與高八度。',
+    tags: ['熱血英雄', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
   { id: '5viU2oo5JzI', title: '散場後的晚風', date: '2026-12-26', length: '2:30',
     intro: '電影散了，燈還亮著。往捷運站走的路上，櫥窗裡那個人笑得很像沒事的自己。開頭用清亮的泛音點出街燈；1:12 的間奏，泛音接著按弦，像車燈沿天橋一盞盞亮過去；到 1:36，低弦退開，只留下「我累了」三個音。古箏原曲（動態歌詞），AI 協作編譜的合成古箏，每分鐘 80 拍的四拍子；用 Aurora MCP 21 弦古箏製作。',
     tags: ['古箏', '器樂', '古箏原曲', '21 弦古箏'] },
