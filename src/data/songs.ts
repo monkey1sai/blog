@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'DtMECMTqIZM', title: '雲開見遠帆', date: '2026-12-30', length: '2:20',
+    intro: '歲末動身，舊鞋陪自己走過碎石灘；天亮翻過最後一道彎，雲開見遠帆，原來海比夢還寬。00:44 一道刮奏推開霧氣後，00:50「雲開見遠帆」才將整段泛音主題完整展開；01:07 起按音與泛音交錯對話。古箏原曲（動態歌詞），D 宮五聲、6/8 拍、86 BPM，以 Aurora MCP 21 弦古箏製作。',
+    tags: ['古箏', '器樂', '古箏原曲', '21 弦古箏'] },
   { id: '_1Ef57Ui8iI', title: '並肩破風 Side by Side Through the Wind', date: '2026-12-28', length: '3:44',
     intro: '年少在風雨操場許下並肩看世界的約定，走過分岔與深夜低潮後，仍記得彼此掌心的餘溫。寫給每一個曾被夢想與現實拉扯、卻還有人並肩的你。D 大調、116 BPM 的 21 弦古箏熱血青春繁中原創歌曲（人聲版，Runway 華語女聲演唱）：原曲以 21 弦古箏 MCP 製作，開場低音八度與上行刮奏預告副歌鉤子，副歌與終段疊入搖指與高八度。',
     tags: ['熱血英雄', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
