@@ -1,6 +1,9 @@
 // 每日新增歌曲：在陣列最前面加一筆即可（最新在前）。id = YouTube 影片 ID。
 export interface Song { id: string; title: string; date: string; length: string; intro: string; tags: string[]; }
 export const songs: Song[] = [
+  { id: 'oxwLcStBOao', title: '青瓷上的金線 Golden Lines on Celadon', date: '2026-12-29', length: '3:59',
+    intro: '有些架吵完很多年，夜裡偶然想起，還是會記得當時沒說出口的那句道歉。陶匠多年後回到舊窯，用金線補好當年吵架時摔碎的青瓷碗；故人抱著松柴回來，兩人在重新燃起的爐火旁和解。寫給每一個心裡還放著一段關係、想向想念的人伸出溫柔一步的你。B 羽調五聲音階、65 BPM 的 21 弦古箏古風抒情繁中原創歌曲（人聲版，Runway 華語女聲演唱）：原曲以 21 弦古箏 MCP 製作，主歌稀疏弱奏，副歌、間奏與終段以高弦滾奏雙音與泛音展開。',
+    tags: ['古風史詩', '原創歌曲', '人聲版', '古箏', '古箏 MCP'] },
   { id: 'DtMECMTqIZM', title: '雲開見遠帆', date: '2026-12-30', length: '2:20',
     intro: '歲末動身，舊鞋陪自己走過碎石灘；天亮翻過最後一道彎，雲開見遠帆，原來海比夢還寬。00:44 一道刮奏推開霧氣後，00:50「雲開見遠帆」才將整段泛音主題完整展開；01:07 起按音與泛音交錯對話。古箏原曲（動態歌詞），D 宮五聲、6/8 拍、86 BPM，以 Aurora MCP 21 弦古箏製作。',
     tags: ['古箏', '器樂', '古箏原曲', '21 弦古箏'] },
